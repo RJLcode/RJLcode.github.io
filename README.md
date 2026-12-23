@@ -15,7 +15,7 @@ Plain HTML and CSS in a single `index.html`, no build step.
 3. In `index.html`, find the block marked **PROJECT LIST: START**. Copy one
    `<li class="card">` block, paste it in position (newest first), and change
    the image paths, alt text, title, description, tags, Updated date and
-   repo, Open link and Code link.
+   repo, and Open link. Cards link only to the live app, not to its code.
    - **Tags:** keep one category tag (for example `Aviation`, `Space`,
      `Sports`, `Public Safety`). Keep `<li class="live">Live data</li>` only
      if the app pulls real-time feeds; delete that line otherwise.
